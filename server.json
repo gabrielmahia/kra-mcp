@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gabrielmahia/kra-mcp",
   "description": "Kenya tax tools: PAYE calculator (2026 rates), VAT, PIN, filing calendar, withholding. Estimates.",
   "repository": {
